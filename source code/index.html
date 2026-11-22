@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Alpine Ascents</title>
+</head>
+<body>
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+  <div class="container">
+    <!-- logo -->
+    <a  class="navbar-brand d-flex" align-items-center gap-2 href="index.html">
+      <img src="assest/images/logo.webp" alt="ALPINE ASCENTS" class="logo-img">
+      <span class="brand-name">ALPINE <span class="brand-highlight">ASCENTS</span>
+    </span>
+    </a>
+    <!-- logo -->
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAlMarkup" aria-controls="navbarNavAlMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAlMarkup">
+      <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="destinations.html">Destinations</a>
+        <a class="nav-link" href="tours.html">Tours</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="btn btn-warning fw-semibold rounded-pill px-4 ms-lg-3 mt-2 mt-lg-0 shadow-sm" href="booking.html">
+          Book Now
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- navbar end -->
+<!-- Carousel Start -->
+<div class="container-fluid p-0 m-0">
+  <div id="carouselExample" class="carousel slide carousel-fade hero-carousel shadow-lg rounded-5 overflow-hidden" data-bs-ride="carousel">
+    
+    <!-- Indicators -->
+    <div class="carousel-indicators mb-4">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="assest/images/img-1.jpg" class="d-block w-100 hero-img" alt="Mountain Peak">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 align-self-start rounded-pill">Guided Expeditions</span>
+          <h1 class="display-3 fw-bold">Conquer the Highest Peaks</h1>
+          <p class="lead mb-4 col-md-7">Experience breathtaking alpine trails and unforgettable summits with our certified mountain guides.</p>
+          <div>
+            <a href="tours.html" class="btn btn-warning btn-lg rounded-pill px-4 fw-semibold me-2">Explore Tours</a>
+            <a href="gallery.html" class="btn btn-outline-light btn-lg rounded-pill px-4">View Gallery</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assest/images/img-2.jpg" class="d-block w-100 hero-img" alt="Alpine Valley">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 align-self-start rounded-pill">World-Class Destinations</span>
+          <h1 class="display-3 fw-bold">Discover Untamed Beauty</h1>
+          <p class="lead mb-4 col-md-7">From glacier treks to scenic ridge walks, tailor your next great outdoor adventure.</p>
+          <div>
+            <a href="destinations.html" class="btn btn-warning btn-lg rounded-pill px-4 fw-semibold">See Destinations</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assest/images/img-3.jpg" class="d-block w-100 hero-img" alt="Basecamp">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 align-self-start rounded-pill">All-Inclusive Packages</span>
+          <h1 class="display-3 fw-bold">Your Journey Starts Here</h1>
+          <p class="lead mb-4 col-md-7">Safe, small-group expeditions designed for both aspiring trekkers and seasoned climbers.</p>
+          <div>
+            <a href="booking.html" class="btn btn-warning btn-lg rounded-pill px-4 fw-semibold">Reserve Your Spot</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon p-3 rounded-circle bg-dark bg-opacity-50" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon p-3 rounded-circle bg-dark bg-opacity-50" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+</div>
+<!-- Carousel End -->
+
+ <!-- <section class="section-padding"> -->
+  <div class="container py-2">
+    <div class="section-heading text-center">
+      <span class="eyebrow green">GO BEYOND THE ORDINARY</span>
+      <h2>Find your kind of <span>adventure</span></h2>
+      <p>Whether you are a first-time explorer or an experienced trekker, there is a trail waiting for you.</p>
+    </div>
+</div></div></section>
+<!-- card --> 
+ <section class="py-6 bg-light"></section>
+  <div class="container-fluid px-3 px-lg-4">
+    <div class="row g-3 justify-content-center">
+      <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-5.jpg" alt="Mountain Adventure">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Mountain Adventure</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Discover the beauty of majestic mountains and breathtaking landscapes. Enjoy exciting trekking trails, explore hidden natural wonders, and create unforgettable memories.
+               </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-6.jpg" alt="The Ultimate Mountain Climb">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">The Ultimate Mountain Climb</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Experience an unforgettable mountain adventure as you climb rocky paths and explore breathtaking alpine landscapes on an exciting journey.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-7.jpg" alt="Rocky Mountain Expedition">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Rocky Mountain Expedition</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Challenge yourself with an exciting mountain expedition surrounded by magnificent rocky peaks and stunning blue skies to discover new heights.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-20.jpg" alt="Nature Hidden Waterfall">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Nature Hidden Waterfall</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Discover the magic of nature with breathtaking waterfalls and lush green landscapes.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-21.jpg" alt="Majestic Mountain Escape">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Majestic Mountain Escape</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Experience the beauty of towering peaks, crystal-clear lakes, and unforgettable mountain views.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-22.jpg" alt="Alpine Paradise">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Alpine Paradise</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Explore stunning alpine scenery surrounded by peaceful forests, beautiful lakes, and majestic peaks.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-23.jpg" alt="Spring Mountain Beauty">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Spring Mountain Beauty</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Enjoy the charm of blooming flowers, fresh mountain air, and colorful natural landscapes.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-md-6 col-lg-4 col-xl-3">
+        <div class="card tour-card h-100 rounded-4 overflow-hidden shadow-sm border-0">
+          <div class="tour-img-wrap">
+            <img src="assest/images/img-24.jpg" alt="Into the Wild">
+          </div>
+          <div class="card-body d-flex flex-column p-4">
+            <h5 class="card-title fw-bold mb-2">Into the Wild</h5>
+            <p class="card-text text-muted small flex-grow-1 mb-4">
+              Discover peaceful mountain valleys, misty forests, and the beauty of untouched wilderness.
+            </p>
+            <a href="tours.html" class="btn btn-warning tour-btn rounded-pill fw-semibold align-self-start px-4">
+              Explore More &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- card -->
+
+ <!-- quantities -->
+ <!-- Stats Band Start -->
+<section class="stats-band py-5 my-5">
+  <div class="container">
+    <div class="stats-wrapper rounded-5 p-4 p-md-5 shadow-lg">
+      <div class="row g-4 text-center">
+        
+        <!-- Stat 1 -->
+        <div class="col-6 col-lg-3">
+          <div class="stat-item h-100">
+            <div class="stat-icon-box">
+              <i class="bi bi-signpost-split"></i>
+            </div>
+            <h2 class="stat-number fw-bold">25+</h2>
+            <p class="stat-label mb-0">Adventure Routes</p>
+          </div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="col-6 col-lg-3">
+          <div class="stat-item h-100">
+            <div class="stat-icon-box">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <h2 class="stat-number fw-bold">12</h2>
+            <p class="stat-label mb-0">Destinations</p>
+          </div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="col-6 col-lg-3">
+          <div class="stat-item h-100">
+            <div class="stat-icon-box">
+              <i class="bi bi-compass"></i>
+            </div>
+            <h2 class="stat-number fw-bold">8+</h2>
+            <p class="stat-label mb-0">Years Exploring</p>
+          </div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="col-6 col-lg-3">
+          <div class="stat-item h-100">
+            <div class="stat-icon-box">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <h2 class="stat-number fw-bold">100%</h2>
+            <p class="stat-label mb-0">Love Of Nature</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Stats Band End -->
+<!-- visit -->  
+ <section class="cta-section position-relative overflow-hidden py-5">
+  <div class="container position-relative z-1 py-4">
+    <div class="cta-card mx-auto text-center p-4 p-md-5">
+      <span class="eyebrow d-inline-block mb-3">
+        <i class="bi bi-compass me-1"></i> YOUR NEXT CHAPTER BEGINS OUT THERE
+      </span>
+      <h2 class="cta-title fw-bold text-dark mb-3">
+        Ready to take the <span class="highlight-text">first step?</span>
+      </h2>
+      <p class="cta-subtitle text-secondary mx-auto mb-4">
+        Choose a trail, pack your gear, and let the mountain adventure unfold with our expert guides.
+      </p>
+      <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+        <a href="booking.html" class="btn btn-warning btn-lg rounded-pill px-5 fw-semibold cta-btn-primary">
+          Plan Your Adventure <i class="bi bi-arrow-right ms-2"></i>
+        </a>
+        <a href="tours.html" class="btn btn-outline-dark btn-lg rounded-pill px-4 fw-semibold cta-btn-secondary">
+          Explore Trails
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+      
+<!-- visit -->
+   <!-- footer -->
+    <footer class="site-footer text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4 justify-content-between">
+      
+      <!-- Brand Column -->
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand fs-3 fw-bold text-white d-inline-flex align-items-center" href="index.html">
+          <i class="bi bi-mountains text-warning me-2"></i>
+          Alpine <span class="text-warning ms-1">Ascents</span>
+        </a>
+        <p class="mt-3 text-white-50 lh-lg">
+          Find your next adventure. Explore breathtaking landscapes and create unforgettable mountain memories with expert guides.
+        </p>
+        <div class="d-flex gap-2 mt-4">
+          <a href="https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiI-4OC6pCYAxVgm1AGHXi-AusYACICCAEQABoCZGc&co=1&ase=2&gclid=Cj0KCQiAk_DXBhCoARIsAHE-omOhsJXtNDkJXBKAihreEs-mnqNMQhIWJlLJHibXhrIaJg1azC0ZGCQaAjdlEALw_wcB&ei=Rj39as3dKKG_hbIPvuyVsAc&cid=CAASuwHkaHc_-eM7oWVHnRF4t7j-hUv7Lgg3O7IpPu30YizwfLvPPrTdeacxWuGOmakGLYV9d2HYsfxkKDjm_vObe9A8tX6G1XhEzkRBExJ9XF1TgxeCYMk5eAwrK6dwXCxjxkpxeGrR44SNP03we5n1Lpwi_dV136Y0ygynba_P9sGu1CaOT83NBIoxFktbWDFjBkd-VA_Tchn0EUYmmDiagbYS9i375huGCFKe91x20abtSdDJwt3_OP5TMMPn&cce=2&category=acrcp_v1_32&sig=AOD64_1EDpHVB5EUC70FekU8xuWEoXFdGg&q&sqi=2&nis=4&adurl=https://www.facebook.com/campaign/landing.php?campaign_id%3D1653377901%26extra_1%3Ds%7Cc%7C318307045126%7Ce%7Cfacebook%27%7C%26placement%3D%26creative%3D318307045126%26keyword%3Dfacebook%27%26partner_id%3Dgooglesem%26extra_2%3Dcampaignid%253D1653377901%2526adgroupid%253D65139789042%2526matchtype%253De%2526network%253Dg%2526source%253Dnotmobile%2526search_or_content%253Ds%2526device%253Dc%2526devicemodel%253D%2526adposition%253D%2526target%253D%2526targetid%253Dkwd-362360550869%2526loc_physical_ms%253D9077135%2526loc_interest_ms%253D9199147%2526feeditemid%253D%2526param1%253D%2526param2%253D%26gad_source%3D1%26gad_campaignid%3D1653377901%26gbraid%3D0AAAAAD2MkOViJv5uQlky6FnFVvIG-qh3a%26gclid%3DCj0KCQiAk_DXBhCoARIsAHE-omOhsJXtNDkJXBKAihreEs-mnqNMQhIWJlLJHibXhrIaJg1azC0ZGCQaAjdlEALw_wcB&ved=2ahUKEwjNmP6B6pCYAxWhX0EAHT52BXYQ0Qx6BAgOEAE" class="social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/?hl=en" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.youtube.com/" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://x.com/?lang=en" class="social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+       <!-- Explore Links -->
+      <div class="col-6 col-lg-2 col-md-3">
+        <h6 class="footer-heading">Explore</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Guided Tours</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Support Links -->
+      <div class="col-6 col-lg-2 col-md-3">
+        <h6 class="footer-heading">Support</h6>
+        <ul class="footer-links">
+          <li><a href="booking.html">Book a Trip</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Safety & Gear</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+         </div>
+
+      <!-- Contact & Newsletter -->
+      <div class="col-lg-4 col-md-12">
+        <h6 class="footer-heading">Get in Touch</h6>
+        <a href="mailto:hello@alpineascents.example" class="contact-item">
+          <i class="bi bi-envelope-fill text-warning me-2"></i>
+          hello@alpineascents.example
+        </a>
+        <a href="tel:+923334444569" class="contact-item">
+          <i class="bi bi-telephone-fill text-warning me-2"></i>
+          +92 333 4441569
+        </a>
+  <!-- Newsletter Box -->
+        <form class="mt-4">
+          <label class="form-label small text-white-50">Subscribe for trail updates & seasonal offers</label>
+          <div class="input-group">
+            <input type="email" class="form-control newsletter-input" placeholder="Enter your email" required>
+            <button class="btn btn-warning fw-semibold px-3" type="submit">Join</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  <!-- Bottom Bar -->
+    <hr class="border-secondary opacity-25 my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-white-50 small gap-2">
+      <span>&copy; 2026 Alpine Ascents. Project demo.</span>
+      <span>Made for Mountain lovers <i class="bi bi-heart-fill text-warning mx-1"></i></span>
+    </div>
+  </div>
+</footer>
+    <!-- footer -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>
