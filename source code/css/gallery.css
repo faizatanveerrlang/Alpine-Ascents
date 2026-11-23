@@ -2306,111 +2306,72 @@ img {
 
 }
 
+                                                                                                                                                                                               
                                                                                                                                                                                                                    
-                                                                                                                                                                                                                   
-                                                                                                                                                                                                                   
-   /*gallery  */     
-   /* Gallery Section */
+/* gallery */
+
+/* FINAL GALLERY GRID FIX */
+
 .gallery-section {
     width: 100%;
     padding: 50px 5%;
     background: #0b1115;
 }
 
-/* Gallery Grid */
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
     width: 100%;
     max-width: 1200px;
-    margin: auto;
+    margin: 10px auto 0;
 }
 
-/* Gallery Cards */
 .gallery-item {
     width: 100%;
     min-width: 0;
+    display: block;
+}
+
+.gallery-item.hide {
+    display: none !important;
 }
 
 .gallery-card {
-    width: 100%;
-    height: 330px;
     position: relative;
+    width: 100%;
+    height: 300px;
     overflow: hidden;
     border-radius: 18px;
-    cursor: pointer;
+    background: var(--bg-card);
 }
 
-/* Images */
 .gallery-card img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
     transition: transform 0.5s ease;
 }
 
-/* Hover Effect */
 .gallery-card:hover img {
-    transform: scale(1.1);
-}
-
-/* Responsive Design */
-@media (max-width: 900px) {
-    .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .gallery-grid {
-        grid-template-columns: 1fr;
-    }
-}
-/* Fix Gallery Card Alignment */
-.gallery-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 25px !important;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.gallery-item {
-    grid-column: auto !important;
-    grid-row: auto !important;
-    width: 100% !important;
-    height: 280px !important;
-}
-
-.gallery-card {
-    width: 100% !important;
-    height: 100% !important;
-    overflow: hidden;
-    border-radius: 18px;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+    transform: scale(1.08);
 }
 
 /* Tablet */
 @media (max-width: 900px) {
     .gallery-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 /* Mobile */
 @media (max-width: 600px) {
     .gallery-grid {
-        grid-template-columns: 1fr !important;
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card {
+        height: 260px;
     }
 }
-/*  */
-   

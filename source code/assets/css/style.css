@@ -1180,4 +1180,7 @@ h1, h2, h3, h4, .brand-name {
     }
 
 }
+.destination-item.hide {
+    display: none !important;
+}
 /* destination */
