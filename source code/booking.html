@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/navbar.css">
+<title>Booking /Alpine Ascents</title>
+</head>
+<body>
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="assest/images/logo.webp" alt="Alpine Ascents" class="logo-img">
+      <span class="brand-name">ALPINE <span class="brand-highlight">ASCENTS</span></span>
+    </a>
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-warning rounded-pill px-4 ms-lg-3 book-now active" href="booking.html" aria-current="page">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- navbar end -->
+ <!-- header -->
+    <header class="page-hero booking-hero">
+    <div class="container">
+        <span class="eyebrow">MAKE IT HAPPEN</span>
+        <h1>Your adventure<br><span>starts here.</span></h1>
+        <p>Share a few details and send us your tour inquiry.</p>
+    </div>
+</header>
+<section class="section-padding">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <span class="eyebrow green">LET'S PLAN IT</span>
+                <h2 class="display-heading">One step closer to <span>the mountains.</span></h2>
+                <p class="text-muted">Complete the inquiry form. This demo validates your details in the browser; it does not make a real reservation or send data to a server.</p>
+                <div class="contact-detail"><i class="bi bi-shield-check"></i><div>
+                    <strong>Plan thoughtfully</strong><span>Check destination conditions and choose a suitable experience.</span>
+                </div>
+            </div>
+            <div class="contact-detail">
+                <i class="bi bi-calendar2-check"></i>
+                <div><strong>Choose your dates</strong><span>Share your preferred travel date and group size.</span></div>
+            </div>
+        </div>
+<div class="col-lg-7">
+    <div class="form-panel">
+        <h3>Tour inquiry form</h3>
+        <form id="bookingForm" novalidate>
+            <div class="row g-3">
+<div class="col-md-6">
+    <label class="form-label">Full name *</label>
+    <input class="form-control name-field" name="name" required minlength="3" maxlength="50" title="Use letters and spaces only" placeholder="Your name">
+</div>
+<div class="col-md-6">
+    <label class="form-label">Email address *</label>
+    <input class="form-control" name="email" type="email" required placeholder="name@example.com">
+</div>
+<div class="col-md-6">
+    <label class="form-label">Select tour *</label>
+    <select class="form-select" name="tour" required>
+        <option value="">Choose a package</option>
+        <option>K2 Base Camp Explorer</option>
+        <option>Fairy Meadows Escape</option>
+        <option>Hunza Valley Discovery</option>
+        <option>Swat Nature Retreat</option>
+    </select>
+</div>
+<div class="col-md-6">
+    <label class="form-label">Number of people *</label>
+    <select class="form-select" name="people" required>
+        <option value="">Select group size</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3-5</option>
+        <option>6-10</option>
+    </select>
+</div>
+<div class="col-md-6">
+    <label class="form-label">Preferred date *</label>
+    <input class="form-control" name="date" type="date" required id="bookingDate">
+</div>
+<div class="col-md-6">
+    <label class="form-label">Phone number</label>
+    <input class="form-control" name="phone" type="tel" placeholder="+92 3XX XXXXXXX">
+</div>
+<div class="col-12">
+    <label class="form-label">Additional message</label>
+    <textarea class="form-control fixed-textarea" name="message" rows="4" maxlength="500" placeholder="Tell us about your plans..."></textarea>
+</div>
+<div class="col-12">
+    <button class="btn btn-warning rounded-pill px-5" type="submit">Send Inquiry <i class="bi bi-arrow-right ms-2"></i></button>
+</div>
+<div class="col-12">
+    <div id="bookingMessage" class="form-message" role="status"></div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+  <!-- header -->
+   <!-- footer -->
+    <footer class="site-footer">
+  <div class="container py-5"><div class="row g-4">
+    <div class="col-lg-4">
+        <a class="navbar-brand fw-bold text-white" href="index.html">ALPINE <span class="text-warning">ASCENTS</span></a>
+        <p class="mt-3 text-white-50">Find your next adventure. Explore breathtaking landscapes and create unforgettable mountain memories.</p>
+    </div>
+    <div class="col-6 col-lg-2">
+        <h6>Explore</h6>
+        <a href="about.html">About us</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tours.html">Tours</a>
+    </div>
+    <div class="col-6 col-lg-2">
+        <h6>Support</h6>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+    <div class="col-lg-4">
+        <h6>Get in touch</h6>
+        <p class="text-white-50 mb-1"><i class="bi bi-envelope me-2"></i>hello@alpineascents.example</p>
+        <p class="text-white-50"><i class="bi bi-telephone me-2"></i>+92 300 1234567</p>
+        <div class="socials">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+    </div>
+  </div>
+  <hr class="border-secondary">
+  <div class="d-flex flex-column flex-md-row justify-content-between text-white-50 small">
+    <span>© 2026 Alpine Ascents. Student project demo.</span>
+    <span>Made for mountain lovers <i class="bi bi-heart-fill text-warning"></i></span>
+</div>
+</div>
+</footer>
+    <!-- footer -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>

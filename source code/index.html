@@ -8,35 +8,30 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/navbar.css">
 <title>Alpine Ascents</title>
 </head>
 <body>
 <!-- navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
   <div class="container">
-    <!-- logo -->
-    <a  class="navbar-brand d-flex" align-items-center gap-2 href="index.html">
-      <img src="assest/images/logo.webp" alt="ALPINE ASCENTS" class="logo-img">
-      <span class="brand-name">ALPINE <span class="brand-highlight">ASCENTS</span>
-    </span>
+    <a class="navbar-brand" href="index.html">
+      <img src="assest/images/logo.webp" alt="Alpine Ascents" class="logo-img">
+      <span class="brand-name">ALPINE <span class="brand-highlight">ASCENTS</span></span>
     </a>
-    <!-- logo -->
-    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAlMarkup" aria-controls="navbarNavAlMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-
-    <div class="collapse navbar-collapse" id="navbarNavAlMarkup">
-      <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-        <a class="nav-link active" href="index.html">Home</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="gallery.html">Gallery</a>
-        <a class="nav-link" href="destinations.html">Destinations</a>
-        <a class="nav-link" href="tours.html">Tours</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-        <a class="btn btn-warning fw-semibold rounded-pill px-4 ms-lg-3 mt-2 mt-lg-0 shadow-sm" href="booking.html">
-          Book Now
-        </a>
-      </div>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-warning rounded-pill px-4 ms-lg-3 book-now" href="booking.html">Book Now</a></li>
+      </ul>
     </div>
   </div>
 </nav>

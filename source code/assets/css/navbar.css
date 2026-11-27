@@ -1,0 +1,105 @@
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  width: 100%;
+  padding: 0.6rem 0;
+  background: rgba(32, 38, 41, 0.97);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.custom-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-right: auto;
+  text-decoration: none;
+}
+
+.custom-navbar .logo-img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  padding: 3px;
+  border: 2px solid #ffc107;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.custom-navbar .brand-name {
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.custom-navbar .brand-highlight {
+  color: #ffc107;
+}
+
+.custom-navbar .nav-link {
+  position: relative;
+  padding: 0.55rem 0.65rem;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #ffc107 !important;
+}
+
+.custom-navbar .nav-link.active {
+  border-bottom: 0 !important;
+}
+
+.custom-navbar .book-now {
+  color: #212529;
+  font-weight: 700;
+}
+
+.custom-navbar .book-now:hover,
+.custom-navbar .book-now:focus {
+  color: #212529;
+  background-color: #e0a800;
+}
+
+@media (min-width: 992px) {
+  .custom-navbar .nav-link::after {
+    position: absolute;
+    right: 0.65rem;
+    bottom: 0.25rem;
+    left: 0.65rem;
+    height: 2px;
+    background: #ffc107;
+    content: "";
+    transform: scaleX(0);
+    transition: transform 0.2s ease;
+  }
+
+  .custom-navbar .nav-link:hover::after,
+  .custom-navbar .nav-link.active::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .custom-navbar .navbar-nav {
+    align-items: flex-start;
+    padding-top: 0.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .custom-navbar .logo-img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .custom-navbar .brand-name {
+    font-size: 1rem;
+  }
+}
