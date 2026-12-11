@@ -45,6 +45,18 @@ const lightboxImage = document.getElementById("lightboxImage");
 const closeLightbox = document.getElementById("closeLightbox");
 
 const viewButtons = document.querySelectorAll(".view-btn");
+const galleryImages = document.querySelectorAll(".gallery-card img");
+
+function showLightbox(image) {
+
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+
+    lightbox.classList.add("show");
+
+    document.body.style.overflow = "hidden";
+
+}
 
 
 // Open image
@@ -52,15 +64,15 @@ viewButtons.forEach(button => {
 
     button.addEventListener("click", function () {
 
-        const image = this.closest(".gallery-card").querySelector("img");
+        showLightbox(this.closest(".gallery-card").querySelector("img"));
+    });
 
-        lightboxImage.src = image.src;
-        lightboxImage.alt = image.alt;
+});
 
-        lightbox.classList.add("show");
+galleryImages.forEach(image => {
 
-        document.body.style.overflow = "hidden";
-
+    image.addEventListener("click", () => {
+        showLightbox(image);
     });
 
 });
@@ -85,7 +97,7 @@ closeLightbox.addEventListener("click", hideLightbox);
 // Click outside image
 lightbox.addEventListener("click", function (event) {
 
-    if (event.target === lightbox) {
+    if (event.target === lightbox || event.target === lightboxImage) {
 
         hideLightbox();
 

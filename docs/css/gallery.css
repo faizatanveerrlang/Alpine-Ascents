@@ -1783,6 +1783,8 @@ img {
                                                                                                                                                                                                                    
     inset: 0;                                                                                                                                                                                                      
                                                                                                                                                                                                                    
+    pointer-events: none;
+
     background: linear-gradient(                                                                                                                                                                                   
                                                                                                                                                                                                                    
         to top,                                                                                                                                                                                                    
@@ -1938,6 +1940,7 @@ img {
 .lightbox.show {                                                                                                                                                                                                   
                                                                                                                                                                                                                    
     display: flex;                                                                                                                                                                                                 
+    pointer-events: auto;
                                                                                                                                                                                                                    
 }                                                                                                                                                                                                                  
                                                                                                                                                                                                                    
@@ -1953,6 +1956,8 @@ img {
                                                                                                                                                                                                                    
     border-radius: 12px;                                                                                                                                                                                           
                                                                                                                                                                                                                    
+    cursor: zoom-out;
+
 }                                                                                                                                                                                                                  
                                                                                                                                                                                                                    
                                                                                                                                                                                                                    
@@ -2249,12 +2254,20 @@ img {
     margin: 0 auto 35px;
 }
 
+/* Video Grid */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
 /* Video Box */
 
 .video-box {
-    max-width: 900px;
-    margin: auto;
-    padding: 10px;
+    min-width: 0;
+    margin: 0;
+    padding: 8px;
     background: rgba(255,255,255,0.07);
     border: 2px solid #ffc107;
     border-radius: 22px;
@@ -2276,11 +2289,19 @@ img {
 
 .video-box video {
     width: 100%;
-    height: 480px;
+    height: 240px;
     display: block;
     object-fit: cover;
     border-radius: 14px;
     background: #000;
+}
+
+.video-title {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 12px 8px 4px;
+    text-align: left;
 }
 
 /* Responsive */
@@ -2291,19 +2312,34 @@ img {
         padding: 60px 15px;
     }
 
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
     .video-box {
         padding: 6px;
         border-radius: 15px;
     }
 
     .video-box video {
-        height: 280px;
+        height: 200px;
     }
 
     .video-description {
         font-size: 14px;
     }
 
+}
+
+@media (max-width: 576px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-box video {
+        height: 240px;
+    }
 }
 
                                                                                                                                                                                                
@@ -2352,6 +2388,7 @@ img {
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s ease;
+    cursor: zoom-in;
 }
 
 .gallery-card:hover img {

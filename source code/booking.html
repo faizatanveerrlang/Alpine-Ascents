@@ -98,8 +98,16 @@
     <input class="form-control" name="date" type="date" required id="bookingDate">
 </div>
 <div class="col-md-6">
-    <label class="form-label">Phone number</label>
-    <input class="form-control" name="phone" type="tel" placeholder="+92 3XX XXXXXXX">
+    <label class="form-label">Phone number *</label>
+  <input
+  type="text"
+  name="phone"
+  placeholder="03XXXXXXXXX"
+  maxlength="11"
+  inputmode="numeric"
+  oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+  class="form-control"
+/>
 </div>
 <div class="col-12">
     <label class="form-label">Additional message</label>
